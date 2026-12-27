@@ -219,3 +219,115 @@ F5 Spread 1 tbsp butter outside 2 slices of sourdough, fill with 80 g grated che
 F6 Toss 80 g grated Gruyère with 1 tsp white wine and 1/2 tsp cornstarch for a fondue melt, fill 2 slices of sourdough, spread 1 tbsp butter outside, and fry in a pan on low 5 min a side until golden.
 F7 Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 slices of sourdough, fill with 80 g grated cheddar, and fry in a pan on low 4 min a side until melted and deep golden.
 F8 Spread 1 tbsp butter outside 2 slices of sourdough, press on 2 tsp semolina, fill with 80 g grated cheddar, and fry in a pan on low 5 min a side until melted inside and the golden crust crackles.
+
+Second polish. F3 had no heat for the dry toast: browning the buttered side mends that. F4 has room
+for a blend. F1 did not say "melted".
+
+G1 Spread 2 tbsp butter on both sides of 2 slices of sourdough, brown one side of each in a pan on low 4 min, close those sides over 80 g grated cheddar, and fry 4 min a side until melted and crisp inside and out.
+G2 Butter 2 slices of sourdough on both sides, brown one side of each in a pan on low 4 min, close those sides over 80 g grated cheddar, and fry 4 min a side until melted, golden and crisp inside and out.
+G3 Spread 2 tbsp butter on both sides of 2 slices of sourdough, brown one side of each in a pan on low 4 min, rub it with cut garlic, close it over 80 g grated cheddar, and fry 4 min a side until golden.
+G4 Butter 2 slices of sourdough on both sides, brown one side of each in a pan on low 4 min, rub it with a cut garlic clove, close it over 80 g grated cheddar, and fry 4 min a side until golden and melted.
+G5 Fill 2 slices of sourdough with 50 g cheddar and 30 g Gruyère, grated, spread 1 tbsp butter outside, fry in a pan on low 5 min a side until golden and melted, then rub the hot crust with cut garlic.
+G6 Fill 2 slices of sourdough with 50 g cheddar and 30 g Gruyère, grated, butter the outsides, fry in a pan on low 5 min a side until golden and melted, then rub the hot crust with a cut garlic clove.
+G7 Spread 1 tbsp butter outside 2 slices of sourdough, fill with 80 g grated Gruyère, fry in a pan on low 5 min a side until golden and melted, then rub the hot crust with a cut garlic clove.
+G8 Lay 2 slices of sourdough, spread with 1 tbsp butter, butter down in a pan, top each with 40 g grated cheddar, cover, cook on low 6 min until golden and molten, then press the cheese sides together.
+
+G1, G2 and G4 are too long. Third polish, with "sourdough slices" (3 saved) and "pan-fry" (5 saved):
+
+H1 Fill 2 sourdough slices with 50 g cheddar and 30 g Gruyère, grated, spread 1 tbsp butter outside, pan-fry on low 5 min a side until golden and melted, then rub the hot crust with a cut garlic clove.
+H2 Butter both sides of 2 sourdough slices, brown one side of each in a pan on low 4 min, rub those sides with cut garlic, close them over 80 g grated cheddar, and fry 4 min a side until golden and melted.
+H3 Butter both sides of 2 sourdough slices, brown one side of each in a pan on low 4 min, close those sides over 80 g grated cheddar, and fry 4 min a side until melted and crisp inside and out.
+H4 Spread 1 tbsp butter outside 2 sourdough slices, fill with 80 g grated cheddar, pan-fry on low 5 min, flip once melted cheese stops the top slice sliding, and fry 4 min more until golden.
+H5 Spread 1 tbsp butter on 2 sourdough slices, lay them butter down in a pan, top each with 40 g grated cheddar, cover, cook on low 6 min until golden and molten, then press the cheese sides together.
+H6 Toss 80 g grated Gruyère with 1 tsp white wine and 1/2 tsp cornstarch for a fondue melt, fill 2 sourdough slices, spread 1 tbsp butter outside, and pan-fry on low 5 min a side until golden.
+H7 Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 sourdough slices, fill with 80 g grated cheddar, and pan-fry on low 4 min a side until melted inside and deep golden outside.
+H8 Spread 1 tbsp butter outside 2 sourdough slices, press on 2 tsp semolina, fill with 80 g grated cheddar, and pan-fry on low 5 min a side until melted inside and the golden crust crackles.
+H9 Spread 1 tbsp butter outside 2 sourdough slices, fill with 80 g grated cheddar, pan-fry on low 5 min a side until golden and melted, then stand it on each edge for 20 seconds to crisp the rim.
+H10 Mash 70 g grated sharp cheddar with 1 tbsp cream cheese so it stays creamy, spread it in 2 sourdough slices, spread 1 tbsp butter outside, and pan-fry on low 5 min a side until golden.
+
+H2 is too long, so it is repaired as J2; H3 gets its butter amount as J3:
+
+J2 Butter both sides of 2 sourdough slices, pan-fry one side of each on low 4 min, rub those sides with cut garlic, close them over 80 g grated cheddar, and fry 4 min a side until golden and melted.
+J3 Spread 2 tbsp butter on both sides of 2 sourdough slices, pan-fry one side of each on low 4 min, close those sides over 80 g grated cheddar, and fry 4 min a side until melted and crisp inside and out.
+
+Lengths: F1 200, F2 192, F3 197, F4 188, F5 195, F6 197, F7 185, F8 195; G1 210, G2 201, G3 200, G4 202,
+G5 198, G6 197, G7 188, G8 198; H1 198, H2 202, H3 190, H4 187, H5 197, H6 189, H7 192, H8 187, H9 192, H10 184;
+J2 195, J3 200.
+
+## Pairs
+
+My own reading, not the contest's model: one author judging its own lines, so the order is a guess for
+outside readers to test. "First / second" gives the winner and margin (1 to 5) when the left line is
+shown first, then when it is shown second. "C" is the criterion that decided.
+
+| pair | first | second | C | reason |
+|---|---|---|---|---|
+| H1 - J2 | H1 2 | H1 1 | 2, 3 | H1 states the butter and a blend, and has fewer moves; J2 has the deeper trick |
+| H1 - J3 | H1 2 | H1 1 | 3, 4 | blend; garlic is easier to remember; but J3 changes the texture more |
+| H1 - H4 | H1 2 | H1 2 | 3, 4 | garlic is tasted, the sliding test only prevents a mess |
+| H1 - H5 | H1 2 | H1 2 | 2 | turning molten cheese face down can spill |
+| H1 - H6 | H1 2 | H1 1 | 2 | H6 needs wine and cornstarch in the house |
+| H1 - H7 | H1 2 | H1 2 | 2 | H7 needs miso, which can catch in the pan |
+| H1 - H8 | H1 2 | H1 2 | 2, 4 | semolina is rarer in a kitchen than garlic |
+| J2 - J3 | J2 1 | J3 1 | 4, 3 | garlic against a butter amount and a stated effect: level |
+| J2 - H4 | J2 2 | J2 1 | 4 | J2 changes the taste and the texture |
+| J2 - H5 | J2 2 | J2 2 | 2 | every move in J2 is safe |
+| J2 - H6 | J2 1 | J2 1 | 2 | ordinary things only |
+| J2 - H7 | J2 2 | J2 1 | 2 | as above |
+| J2 - H8 | J2 2 | J2 1 | 4 | taste over crackle |
+| J3 - H4 | J3 2 | J3 1 | 4 | a visible, tasted result |
+| J3 - H5 | J3 2 | J3 2 | 2 | no spill |
+| J3 - H6 | J3 1 | J3 1 | 2 | nothing to buy |
+| J3 - H7 | J3 1 | J3 1 | 2 | as above |
+| J3 - H8 | J3 2 | J3 1 | 4 | crisp inside is new, crisp outside is expected |
+| H4 - H5 | H4 1 | H4 1 | 2 | the safer turn |
+| H4 - H6 | H6 1 | H4 1 | 4, 2 | level: better trick against easier line |
+| H4 - H7 | H4 1 | H7 1 | 2, 4 | level |
+| H4 - H8 | H4 1 | H8 1 | 2, 4 | level |
+| H5 - H6 | H6 1 | H6 1 | 2 | H5's last move is a risk |
+| H5 - H7 | H7 1 | H5 1 | 2, 4 | level |
+| H5 - H8 | H8 1 | H8 1 | 2 | as H6 |
+| H6 - H7 | H6 1 | H6 1 | 4 | the effect is said |
+| H6 - H8 | H6 1 | H8 1 | 4, 2 | level |
+| H7 - H8 | H8 1 | H8 1 | 4 | "crackles" is an effect, miso leaves it unsaid |
+
+Wins: H1 7; J2 5 and J3 5, level with each other; H6 2, H8 2, H4 1, H7 0, H5 0.
+
+### Against the field (stand-ins written here, not anyone's entry)
+
+- S1, frico: Spread 1 tbsp butter outside 2 sourdough slices, fill with 80 g grated cheddar, fry in a pan on low 4 min a side, then crisp 2 tbsp grated cheddar around it into a lacy skirt.
+- S2, parmesan mayo: Spread 1 tbsp mayonnaise outside 2 sourdough slices, press on 1 tbsp grated parmesan, fill with 80 g grated cheddar, and fry in a pan on low 4 min a side until golden.
+- S3, lid and rest: Butter 2 sourdough slices outside, fill with 80 g grated cheddar, start in a cold pan, cook covered on low 5 min, flip, cook uncovered 4 min until golden, and rest 1 min.
+
+Same result in both orders unless said.
+
+| against | H1 | J2 | J3 |
+|---|---|---|---|
+| S1 | wins by 1 shown first, loses by 1 shown second, so level: a judge who loves crisp cheese may turn it | wins by 1 | level |
+| S2 | wins by 1: a blend, and the garlic comes last | wins by 1 | wins by 1 |
+| S3 | wins by 2: S3 has no single trick | wins by 2 | wins by 2 |
+
+### Reasons to reject the leader, H1
+
+- "Garlic is only a garnish": it is a real step tasted in every bite, but it does not change the
+  texture. J2 and J3 answer that, and are ranked next for that reason.
+- "Does garlic rub off on buttery fried bread?" Yes, fried sourdough is rough and hot enough.
+- "5 min a side on low browns too little": it is the long end of the normal range, and "until golden" governs.
+- Garlic may be used by other rivals. It is not in the list of crowded titles; how rare it is, I cannot check.
+
+Decision: H1 goes in. Its effect is not said in the line, because that would cost the butter amount or "melted".
+
+## Shortlist
+
+1. Fill 2 sourdough slices with 50 g cheddar and 30 g Gruyère, grated, spread 1 tbsp butter outside, pan-fry on low 5 min a side until golden and melted, then rub the hot crust with a cut garlic clove.
+2. Butter both sides of 2 sourdough slices, pan-fry one side of each on low 4 min, rub those sides with cut garlic, close them over 80 g grated cheddar, and fry 4 min a side until golden and melted.
+3. Spread 2 tbsp butter on both sides of 2 sourdough slices, pan-fry one side of each on low 4 min, close those sides over 80 g grated cheddar, and fry 4 min a side until melted and crisp inside and out.
+4. Toss 80 g grated Gruyère with 1 tsp white wine and 1/2 tsp cornstarch for a fondue melt, fill 2 sourdough slices, spread 1 tbsp butter outside, and pan-fry on low 5 min a side until golden.
+5. Spread 1 tbsp butter outside 2 sourdough slices, press on 2 tsp semolina, fill with 80 g grated cheddar, and pan-fry on low 5 min a side until melted inside and the golden crust crackles.
+6. Spread 1 tbsp butter outside 2 sourdough slices, fill with 80 g grated cheddar, pan-fry on low 5 min, flip once melted cheese stops the top slice sliding, and fry 4 min more until golden.
+7. Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 sourdough slices, fill with 80 g grated cheddar, and pan-fry on low 4 min a side until melted inside and deep golden outside.
+8. Spread 1 tbsp butter on 2 sourdough slices, lay them butter down in a pan, top each with 40 g grated cheddar, cover, cook on low 6 min until golden and molten, then press the cheese sides together.
+9. Spread 1 tbsp butter outside 2 sourdough slices, fill with 80 g grated cheddar, pan-fry on low 5 min a side until golden and melted, then stand it on each edge for 20 seconds to crisp the rim.
+10. Mash 70 g grated sharp cheddar with 1 tbsp cream cheese so it stays creamy, spread it in 2 sourdough slices, spread 1 tbsp butter outside, and pan-fry on low 5 min a side until golden.
+
+Numbers 9 and 10 did not play the pairs; they are here as different tricks, each complete.

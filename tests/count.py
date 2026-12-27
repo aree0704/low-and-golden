@@ -11,7 +11,12 @@ import re
 NOTES = pathlib.Path(__file__).resolve().parent.parent / "NOTES.md"
 CANDIDATE = re.compile(r"^([A-Z]+\d+[a-z]?) (?:\((\d+)\) )?([A-Z][a-z].+)$")
 CUT_ROW = re.compile(r"^\| (L\d+) \| (\d+) \|", re.M)
-stated_in_table = dict(CUT_ROW.findall(NOTES.read_text(encoding="utf-8")))
+PAIR = re.compile(r"\b(L\d+) (\d{3})/(\d{3})\b")
+LISTED = re.compile(r"\b([FGHJ]\d+) (\d{3})\b")
+notes_text = NOTES.read_text(encoding="utf-8")
+stated_in_table = dict(CUT_ROW.findall(notes_text)) | dict(LISTED.findall(notes_text))
+for line_name, shorter, exact in PAIR.findall(notes_text):
+    stated_in_table |= {line_name + "a": shorter, line_name + "b": exact}
 
 total = wrong = 0
 for row in NOTES.read_text(encoding="utf-8").splitlines():
@@ -26,4 +31,8 @@ for row in NOTES.read_text(encoding="utf-8").splitlines():
         wrong += 1
         note = "  TOO LONG" if real > 200 else ""
         print(f"{name}: stated {stated}, is {real}{note}")
-print(f"{total} lines, {wrong} to correct")
+print(f"{total} lines, {wrong} wrong or too long")
+
+shortlist = re.findall(r"^\d+\. (.+)$", notes_text.split("## Shortlist")[-1], re.M)
+print("shortlist:", [len(text) for text in shortlist])
+assert len(shortlist) == 10 and max(map(len, shortlist)) <= 200

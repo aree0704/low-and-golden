@@ -4,9 +4,9 @@ import os
 import pathlib
 
 LINE = (
-    "Butter 2 slices of sourdough on both sides, fry one side of each in a pan on low 3 min, "
-    "close the fried sides over 80 g grated cheddar, and fry 4 min a side until melted and "
-    "all four faces are crisp."
+    "Fill 2 sourdough slices with 50 g cheddar and 30 g Gruyère, grated, spread 1 tbsp butter "
+    "outside, pan-fry on low 5 min a side until golden and melted, then rub the hot crust "
+    "with a cut garlic clove."
 )
 LIMIT = 200
 
@@ -19,6 +19,8 @@ def problem(line):
         return "the line must be one line with no space or break around it"
     if len(line) > LIMIT:
         return f"the line has {len(line)} characters, the limit is {LIMIT}"
+    if not line.endswith(".") or ". " in line:
+        return "the line must be one sentence"
     return None
 
 
