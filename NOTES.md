@@ -384,3 +384,55 @@ K1 against each change, by the criteria in order:
 
 Decision: K1, unchanged. What may still count against it: miso is not in every kitchen, and on a very
 weak flame 4 min gives gold rather than toffee.
+
+## Revision 3: what the official round said
+
+The miso line came 1,249th of 2,235 in the first official round, below the middle. Twelve blind
+readers had liked it; the contest's judge did not, and its result counts for more. The round gives a
+place, not reasons. My guess: miso is the one thing a hungry cook may not have tonight, and the brief
+puts cookable (2) before memorable (4).
+
+So miso is out. The entrant's planning assistant had six new readers compare six versions without it.
+First came a Parmesan crust with the lid on for the first side and off for the second (mean 2.0):
+"changes how the sandwich cooks", complete and cookable. A plain complete recipe with no trick was last
+with all six, so a trick is still needed.
+
+This goes against my first list, which struck lid and Parmesan as crowded. Being ordinary may be worth
+more to this judge than being rare; that is a guess until the next round.
+
+M1 Spread 1 tbsp butter outside 2 sourdough slices, press on 1 tbsp grated Parmesan, fill with 80 g grated cheddar, pan-fry on low covered 4 min, then flip and fry uncovered 4 min until crisp and molten.
+M2 Spread 1 tbsp butter outside 2 sourdough slices, press on 1 tbsp grated Parmesan, fill with 80 g grated cheddar, pan-fry on low covered 4 min, then flip and fry uncovered 4 min until golden and molten.
+M3 Spread 1 tbsp butter outside 2 sourdough slices, press on 1 tbsp grated Parmesan, fill with 80 g grated cheddar, pan-fry covered on low 4 min, then flip and fry uncovered 4 min until crisp and molten.
+M4 Spread 1 tbsp butter outside 2 sourdough slices, press on 1 tbsp grated Parmesan, fill with 80 g grated cheddar, pan-fry on low covered 4 min, then flip and fry uncovered 4 min until crisp and melted.
+
+Lengths: M1 200, M2 201, M3 200, M4 200. M1 is the line as it was given to me.
+
+M3 against the element table:
+
+| element | in M3 | mark |
+|---|---|---|
+| E1 bread | 2 sourdough slices | + |
+| E2 cheese | 80 g grated cheddar inside, 1 tbsp grated Parmesan on the crust | + |
+| E3 fat | 1 tbsp butter, outside | + |
+| E4 pan, heat | pan-fry, on low | + |
+| E5 time | 4 min covered, 4 min uncovered after the flip: both sides said | + |
+| E6 done | crisp and molten | +, though no colour is named |
+| E7 trick | Parmesan pressed on before frying; lid on for side one, off for side two | + |
+| E8 form | one sentence, 200 characters, in cooking order | + |
+
+Arithmetic: 80 g cheddar melts in 8 min, sooner with the lid holding the heat in. 1 tbsp Parmesan is
+about 5 g, half a tablespoon a face: a thin crust that browns on low without burning. The lid also
+holds steam, which softens the top; the second side without a lid dries again. The first side is then
+on top, in open air, so it stays crisp.
+
+M1 against each change, by the criteria in order:
+
+| change | criterion | better | reason |
+|---|---|---|---|
+| M2 "golden" | gate | M1 | a colour is easier to check, but the line has 201 characters and is out |
+| M3 "covered on low 4 min" | 5 | M3 | level on 1 to 4, same words and length; "on low covered 4 min" stumbles, and M3 matches "fry uncovered 4 min" |
+| M4 "melted" | 4 | M1 | level on 1 to 3; "molten" says it flows |
+
+Decision: M3, the given line with "covered" moved forward two words. No word added, dropped or changed.
+The six readers saw M1, not M3. What may count against it: both halves of the trick are common in this
+contest, and two steps (Parmesan, lid) may read as two tricks instead of one.

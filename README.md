@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/aree0704/low-and-golden/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/leaderboard)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/aree0704/low-and-golden/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
 
-> Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 sourdough slices, fill with 50 g cheddar and 30 g Gruyère, grated, and pan-fry on low 4 min a side until melted and toffee-brown.
+> Spread 1 tbsp butter outside 2 sourdough slices, press on 1 tbsp grated Parmesan, fill with 80 g grated cheddar, pan-fry covered on low 4 min, then flip and fry uncovered 4 min until crisp and molten.
 
 ## How it was made
 
@@ -16,10 +16,15 @@ garlic line first and the miso butter seventh.
 Then two rounds of blind readers, asked by the entrant's planning assistant, turned that order over.
 In the first, six readers put the miso butter first and the garlic line sixth. The assistant tightened
 the wording of the best lines, and six new readers compared eight versions: miso butter with a blend
-of two cheeses came first, and that is the line above.
+of two cheeses came first, and was entered.
 
-The trick works in the pan: miso brings sugar and amino acids to the butter, so the crust browns
-deeper and tastes savoury, and the low heat keeps it from catching. Nobody has cooked the line for this entry. All lines, cuts and verdicts are in [NOTES.md](NOTES.md).
+The contest's judge disagreed: in the first official round the miso line came 1,249th of 2,235. So the
+miso went. The assistant had six more readers compare six versions without it. The Parmesan crust with the lid on, then off, came first, and a plain recipe with no trick
+came last with all six. The line above is that one, with "covered" moved so that it reads more easily.
+
+The trick works in the pan: the lid holds the heat in while the first side fries, so the cheddar melts
+early, and frying the second side without it lets the steam out, so the Parmesan crust stays crisp.
+Nobody has cooked the line for this entry. All lines, cuts and verdicts are in [NOTES.md](NOTES.md).
 
 ## Run it
 
