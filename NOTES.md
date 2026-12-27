@@ -331,3 +331,56 @@ Decision: H1 goes in. Its effect is not said in the line, because that would cos
 10. Mash 70 g grated sharp cheddar with 1 tbsp cream cheese so it stays creamy, spread it in 2 sourdough slices, spread 1 tbsp butter outside, and pan-fry on low 5 min a side until golden.
 
 Numbers 9 and 10 did not play the pairs; they are here as different tricks, each complete.
+
+## Revision 2: what blind readers said
+
+Six readers who knew nothing of this session ranked the ten lines of the shortlist, each in another
+order. The garlic line, my first, came sixth (mean place 5.8). The miso butter, my seventh, came first
+(2.2). The entrant's planning assistant then tightened the best lines, and six new readers compared
+eight versions, one of them a stand-in for the crowded tricks. The miso butter with the two-cheese
+blend came first (2.5).
+
+Why the garlic line lost, as I read it (I have only the places, not the readers' reasons): the garlic
+comes after the cooking, so it seasons a finished sandwich. The miso goes into the fat, so it changes
+the crust while it fries. My pairs marked miso down for being a thing to buy and for an unsaid effect;
+the first counted less than I thought, and the new ending names the colour.
+
+The new line and the one-word changes I tried:
+
+K1 Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 sourdough slices, fill with 50 g cheddar and 30 g Gruyère, grated, and pan-fry on low 4 min a side until melted and toffee-brown.
+K2 Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 sourdough slices, fill with 50 g cheddar and 30 g Gruyère, grated, and pan-fry on low 4 min a side until melted and deep golden.
+K3 Mash 1 tsp white miso into 1 tbsp soft butter, spread it outside 2 sourdough slices, fill with 50 g cheddar and 30 g Gruyère, grated, and pan-fry on low 5 min a side until melted and toffee-brown.
+K4 Mash 1 tsp white miso into 1 tbsp soft butter, spread outside 2 sourdough slices, fill with 50 g cheddar and 30 g Gruyère, grated, and pan-fry on low 4 min a side until melted and toffee-brown.
+K5 Mash 1 tsp white miso into 1 tbsp soft butter, spread it on 2 sourdough slices, fill with 50 g cheddar and 30 g Gruyère, grated, and pan-fry on low 4 min a side until melted and toffee-brown.
+
+Lengths: K1 196, K2 195, K3 196, K4 193, K5 191.
+
+K1 against the element table:
+
+| element | in K1 | mark |
+|---|---|---|
+| E1 bread | 2 sourdough slices | + |
+| E2 cheese | 50 g cheddar and 30 g Gruyère, grated | + |
+| E3 fat | 1 tbsp soft butter, outside | + |
+| E4 pan, heat | pan-fry on low | + |
+| E5 time | 4 min a side | + |
+| E6 done | melted and toffee-brown | + |
+| E7 trick | 1 tsp white miso mashed into the butter, first step | + |
+| E8 form | one sentence, 196 characters, in cooking order | + |
+
+Arithmetic: 80 g grated cheese is inside the 60 to 90 g that melts in 8 min. 1 tbsp butter covers two
+outsides. 1 tsp miso in 1 tbsp butter is about 1 to 3, salty but not too much over two faces. 4 min a
+side on low is inside the 3 to 5 min range; miso brings sugar and amino acids, so it colours sooner
+than butter alone, and it would catch on a higher heat.
+
+K1 against each change, by the criteria in order:
+
+| change | criterion | better | reason |
+|---|---|---|---|
+| K2 "deep golden" | 4 | K1 | level on 1 to 3; "toffee-brown" is an exact colour, darker than plain butter gives, and shows what the miso did |
+| K3 "5 min" | 2, 3 | K1 | both possible; miso browns faster, so the shorter time is the safer one, and "until" lets a slow stove take longer |
+| K4 without "it" | 2 | K1 | "spread outside 2 slices" leaves the reader to look for what is spread |
+| K5 "on" for "outside" | 3 | K1 | loses the outside, which the brief names |
+
+Decision: K1, unchanged. What may still count against it: miso is not in every kitchen, and on a very
+weak flame 4 min gives gold rather than toffee.
