@@ -12,7 +12,7 @@ NOTES = pathlib.Path(__file__).resolve().parent.parent / "NOTES.md"
 CANDIDATE = re.compile(r"^([A-Z]+\d+[a-z]?) (?:\((\d+)\) )?([A-Z][a-z].+)$")
 CUT_ROW = re.compile(r"^\| (L\d+) \| (\d+) \|", re.M)
 PAIR = re.compile(r"\b(L\d+) (\d{3})/(\d{3})\b")
-LISTED = re.compile(r"\b([FGHJKM]\d+) (\d{3})\b")
+LISTED = re.compile(r"\b([FGHJKMN]\d+) (\d{3})\b")
 notes_text = NOTES.read_text(encoding="utf-8")
 stated_in_table = dict(CUT_ROW.findall(notes_text)) | dict(LISTED.findall(notes_text))
 for line_name, shorter, exact in PAIR.findall(notes_text):

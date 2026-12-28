@@ -436,3 +436,43 @@ M1 against each change, by the criteria in order:
 Decision: M3, the given line with "covered" moved forward two words. No word added, dropped or changed.
 The six readers saw M1, not M3. What may count against it: both halves of the trick are common in this
 contest, and two steps (Parmesan, lid) may read as two tricks instead of one.
+
+## Revision 4: the second official place
+
+| line | official place | field | share of the field at or above it |
+|---|---|---|---|
+| miso butter, two cheeses (K1) | 1,249th | 2,235 | 56 % |
+| butter, Parmesan crust, lid on then off (M3) | 669th | 2,680 | 25 % |
+
+So the ordinary ingredients did much better with the real judge, but only the best 500 go on to the
+final, and 669th is outside. Twelve blind readers, asked in two rounds by the entrant's planning
+assistant, compared nine complete recipes. In the last round the line below came first with four of
+six and second with two (mean 1.33); M3 had 3.00. Their reasons: two cheeses with grams, mayonnaise
+clearly on the outside, a Parmesan crust one can repeat, the lid on for the first side.
+
+N1 Spread 1 tbsp mayo outside 2 sourdough slices, press on 1 tbsp grated Parmesan, fill with 50 g cheddar and 30 g Gruyere, and pan-fry on low 4 min a side, covered for the first, until crisp and molten.
+
+Length: N1 200. It is used exactly as the readers saw it.
+
+What changed from M3: mayonnaise for butter, a blend of 50 g and 30 g for 80 g of cheddar, and the lid
+said in four words after "4 min a side". The Parmesan, the low heat, the minutes and the end are the same.
+
+N1 against the element table:
+
+| element | in N1 | mark |
+|---|---|---|
+| E1 bread | 2 sourdough slices | + |
+| E2 cheese | 50 g cheddar and 30 g Gruyere, 1 tbsp grated Parmesan on the crust | + amounts; "grated" is said only of the Parmesan |
+| E3 fat | 1 tbsp mayo, outside | + |
+| E4 pan, heat | pan-fry on low | + |
+| E5 time | 4 min a side | + |
+| E6 done | crisp and molten | +, no colour named |
+| E7 trick | Parmesan pressed into the mayo; lid on for the first side | + |
+| E8 form | one sentence, 200 characters | + |
+
+Arithmetic: 80 g of cheese is inside the 60 to 90 g that melts in 8 min, sooner under a lid. 1 tbsp mayo
+covers two outsides. Mayonnaise browns more slowly than butter, so 4 min on low may leave it pale; the
+Parmesan browns too and helps, and "until crisp" lets the cook go on.
+
+What may still count against it: the cheddar and Gruyere are not said to be grated or sliced, the flip
+is only implied by "a side", and Parmesan in mayonnaise is among the commonest tricks of this contest.
